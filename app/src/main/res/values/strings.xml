@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Mis Tareas</string>
+    <string name="login_subtitle">Tu día, en orden.\nA tu ritmo.</string>
+    <string name="login_desc">Inicia sesión y haz espacio para lo importante.</string>
+    <string name="label_username">Nombre usuario</string>
+    <string name="hint_username">Escribe tu nombre de usuario</string>
+    <string name="label_password">Contraseña</string>
+    <string name="hint_password">Escribe tu contraseña</string>
+    <string name="btn_login">Iniciar sesión</string>
+    <string name="btn_create_account">¿Crear cuenta?</string>
+
+    <string name="tasks_title">Mis Tareas</string>
+    <string name="tasks_quote">Un paso a la vez.</string>
+    <string name="tasks_pending">%1$d pendientes · %2$d completadas</string>
+    <string name="tasks_progress">Tu progreso de hoy</string>
+    <string name="tasks_footer">Cada pequeña tarea cuenta.</string>
+</resources>
